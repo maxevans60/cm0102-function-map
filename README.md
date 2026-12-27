@@ -6,7 +6,7 @@ The data map covers the 4,428 global variables that these functions touch. Each 
 
 Search both by address (the offset that Olly shows) or by word: **https://maxevans60.github.io/cm0102-function-map/**
 
-The map came out of the [Bosman Edition](https://github.com/maxevans60/cm0102-bosman-edition), a recompiled port of the game to Mac, Windows and Linux. It is free for anyone who patches, mods or studies the game.
+The map came out of the [Bosman Edition](https://github.com/maxevans60/cm0102-bosman-edition), a recompiled port of the game to Mac, Windows and Linux. It is free for noncommercial use by anyone who patches, mods or studies the game.
 
 ## Look up an offset or address
 
@@ -62,8 +62,6 @@ Open an issue with the address, the name you think is right and what the code do
 
 ## Licence
 
-The map is under [CC BY 4.0](LICENSE). You may copy, change and share it, also in your own tools and patches, if you credit "CM 01/02 function map, github.com/maxevans60/cm0102-function-map".
-
-[AI-LICENSE.md](AI-LICENSE.md) gives full permission for any use with AI, machine learning and large language models: training, datasets, agents and AI-built tools. That use needs no permission and no credit.
+The map is under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, change and share it free of charge, also in your own tools and patches, but you may not sell it, charge for access to it or use it in a paid product or service. If you share it, include the licence or a link to it, and the Required Notice line in it. The licence text decides.
 
 This is an unofficial fan project. It is not affiliated with or endorsed by Sports Interactive, SEGA, Eidos or Square Enix. Championship Manager is a trademark of Square Enix.
